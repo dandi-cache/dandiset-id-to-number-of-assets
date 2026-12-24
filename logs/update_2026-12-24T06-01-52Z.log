@@ -1,0 +1,5 @@
+2026-12-24T06:01:52Z INFO Logging to /tmp/logs/update_2026-12-24T06-01-52Z.log.
+2026-12-24T06:01:52Z INFO Update dandiset-id-to-number-of-assets (base directory /tmp).
+2026-12-24T06:01:54Z INFO Reading 1319 of 1319 Dandisets this run.
+2026-12-24T06:02:15Z INFO Progress: 1,319 of 1,319 candidates recorded (100.0%).
+2026-12-24T06:02:16Z INFO Wrote 1038 records to /tmp/derivatives/dandiset_id_to_number_of_assets.zarr in 0.4 min (peak memory 2081 MiB).
